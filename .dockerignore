@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+yarn-error.log
+.git
+.gitignore
+README.md
+.env
+.env.local
+.env.*.local
+.next
+out
+coverage
+*.pem
+ssl
+resi.db
+.DS_Store
